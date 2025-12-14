@@ -199,48 +199,59 @@ npm run test -- --coverage
 
 ## My AI Usage
 
-Throughout the development of this Sweet Shop Management System, I leveraged AI tools to enhance productivity and solve complex problems. Here's a detailed account of my AI usage:
+During the development of the Sweet Shop Management System, I actively used **ChatGPT** as an AI assistant to support and improve my development workflow. The use of AI was transparent, responsible, and aligned with the assignment’s AI usage policy.
 
-### AI Tools Used
-- **Grok (xAI)**: Primary AI assistant for debugging, code review, and implementation guidance
-- **GitHub Copilot**: Used for code suggestions and boilerplate generation
+### AI Tool Used
+- **ChatGPT (OpenAI)**
 
-### How AI Was Used
+### How ChatGPT Was Used
 
-1. **Initial Project Setup and Architecture**:
-   - Used Grok to brainstorm the overall project structure and API design
-   - Generated initial boilerplate code for Express routes and controllers
+1. **Project Planning & Architecture**
+   - Helped in designing the overall full-stack architecture (backend + frontend).
+   - Assisted in defining REST API endpoints according to the assignment requirements.
+   - Guided structuring the project folders for scalability and clarity.
 
-2. **Debugging and Error Resolution**:
-   - Consulted Grok extensively for resolving routing issues in the React frontend
-   - Fixed React Router context errors and navigation problems
-   - Resolved database connection and authentication middleware issues
+2. **Backend Development**
+   - Assisted in writing Express controllers, services, and middleware.
+   - Helped implement JWT-based authentication and role-based authorization (Admin/User).
+   - Supported Sequelize model design and PostgreSQL integration.
+   - Helped debug API errors and fix routing and middleware issues.
 
-3. **Code Quality and Best Practices**:
-   - Used AI to review code for security vulnerabilities and performance optimizations
-   - Implemented proper error handling and validation based on AI suggestions
+3. **Test-Driven Development (TDD)**
+   - Assisted in writing Jest and Supertest test cases before implementation.
+   - Helped follow the Red-Green-Refactor approach for backend logic.
+   - Supported improving test coverage and fixing failing tests.
 
-4. **Testing Implementation**:
-   - Generated test cases and Jest configurations with AI assistance
-   - Created comprehensive test suites for API endpoints and services
+4. **Frontend Development**
+   - Assisted in building React components (Auth, Sweet List, Admin views).
+   - Helped resolve React Router issues, protected routes, and token handling.
+   - Guided integration of frontend with backend APIs using Axios.
+   - Helped design a clean, responsive UI with card-based layouts.
 
-5. **UI/UX Improvements**:
-   - Got suggestions for responsive design and user experience enhancements
-   - Implemented card-based layouts and improved form validations
+5. **Debugging & Error Resolution**
+   - Helped troubleshoot authentication, routing loops, token issues, and CORS problems.
+   - Assisted in fixing React state and navigation issues.
+   - Provided explanations for errors and best practices to avoid them.
 
-### Impact on Workflow
+6. **Documentation**
+   - Assisted in writing this README file.
+   - Helped structure clear setup instructions, API documentation, and screenshots section.
+   - Ensured compliance with the assignment’s AI transparency requirements.
 
-AI tools significantly accelerated development by:
-- Reducing debugging time by providing quick solutions to common issues
-- Offering alternative approaches to problems I hadn't considered
-- Ensuring adherence to best practices and modern standards
-- Helping maintain TDD principles by suggesting test cases
+### Impact on My Workflow
 
-However, all AI-generated code was reviewed, modified, and integrated manually to ensure it met the project requirements and maintained code quality. AI served as a powerful assistant rather than a replacement for human development skills.
+Using ChatGPT significantly improved productivity by:
+- Reducing debugging time
+- Clarifying complex concepts quickly
+- Improving code quality and structure
+- Helping maintain consistency across backend, frontend, and tests
+
+All AI-generated suggestions were **reviewed, understood, and manually implemented** by me. ChatGPT was used strictly as a development assistant and learning aid, not as a replacement for my own work.
 
 ### Reflection
 
-Using AI in this project demonstrated how these tools can enhance developer productivity while maintaining the integrity of the development process. The key is to use AI as a collaborative tool, not a crutch, and always validate AI suggestions against project requirements and best practices.
+This project demonstrated how AI tools like ChatGPT can be effectively used in modern software development when combined with strong fundamentals, critical thinking, and hands-on implementation.
+
 
 ## Contributing
 
